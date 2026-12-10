@@ -3,6 +3,9 @@ name = "wackasm"
 version = "0.1.0"
 edition = "2024"
 
+[features]
+compact-instructions = []
+
 [dependencies]
 anyhow = "1.0.104"
 serde = { version = "1.0.229", features = ["derive", "rc"] }
@@ -17,6 +20,7 @@ paste = "1.0.15"
 bitcode = { version = "0.6.9", features = ["serde"] }
 criterion = "0.5"
 wasmi = "2.0.0"
+wat = "1.263.0"
 
 [[bench]]
 name = "percent_of_wasmi"
